@@ -2,7 +2,7 @@
   "meta": {
     "engine": "BlortBot Bankr Telemetry Terminal v2.6",
     "targetOrigin": "Bankr API + DexScreener",
-    "updatedAt": "2026-12-20T05:58:01.723Z",
+    "updatedAt": "2026-12-20T11:56:42.927Z",
     "builder": "@0xliamdavis",
     "botAccount": "@BotBlort",
     "targetChain": "BASE",
@@ -10,9 +10,9 @@
   },
   "summary": {
     "totalAnalyzed": 40,
-    "withMarketData": 15,
-    "safeTokensCount": 7,
-    "highRiskCount": 5,
+    "withMarketData": 16,
+    "safeTokensCount": 8,
+    "highRiskCount": 4,
     "totalWhaleAlerts": 0
   },
   "tokens": [
@@ -185,7 +185,7 @@
       "deployer": "0x9e2120ff9b087ec22be4bb2037481d7c7ce1f37d",
       "feeRecipient": "0x9e2120ff9b087ec22be4bb2037481d7c7ce1f37d",
       "launchTimestamp": 1797732542762,
-      "isNew": true,
+      "isNew": false,
       "hasMarketData": true
     },
     {
@@ -232,14 +232,14 @@
       "chain": "BASE",
       "protocol": "DOPPLER",
       "dexId": "uniswap",
-      "priceUsd": "1.0030e-7",
-      "priceChange24h": 0.1,
-      "volume24h": 5.37,
+      "priceUsd": "1.0060e-7",
+      "priceChange24h": 0.38,
+      "volume24h": 6.6,
       "volume1h": 0.2,
-      "liquidityUsd": 8529.93,
-      "fdv": 10035,
+      "liquidityUsd": 8553.67,
+      "fdv": 10063,
       "txns24h": {
-        "buys": 28,
+        "buys": 100,
         "sells": 0
       },
       "safety": {
@@ -254,7 +254,7 @@
       "deployer": "0x329a795fd7037132a1ae0fc74b5bc3aa6458b44b",
       "feeRecipient": "0x329a795fd7037132a1ae0fc74b5bc3aa6458b44b",
       "launchTimestamp": 1797737086603,
-      "isNew": true,
+      "isNew": false,
       "hasMarketData": true
     },
     {
@@ -434,6 +434,41 @@
     },
     {
       "rank": 13,
+      "name": "BankrID",
+      "symbol": "BID",
+      "address": "0xb0e36ce0402792b33c0c62c5cfcf9d56fa9d4ba3",
+      "pairAddress": "0x77ed34f24f0d8d2e95c6bd8ef75d8dc472c5f09d6c0cb82ff424ccd506802143",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.8690e-8",
+      "priceChange24h": 0,
+      "volume24h": 0.15,
+      "volume1h": 0,
+      "liquidityUsd": 8389.47,
+      "fdv": 9870,
+      "txns24h": {
+        "buys": 1,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 75,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x77ed34f24f0d8d2e95c6bd8ef75d8dc472c5f09d6c0cb82ff424ccd506802143",
+      "poolId": "0x77ed34f24f0d8d2e95c6bd8ef75d8dc472c5f09d6c0cb82ff424ccd506802143",
+      "deployer": "0xcc789bebfd8bcc10ca32f1111365c3d6e8b31a49",
+      "feeRecipient": "0x837764043d7c7ee686e97b6809e7b706297e4660",
+      "launchTimestamp": 1797756899189,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 14,
       "name": "Reddit, Inc. © (reddit)",
       "symbol": "reddit",
       "address": "0x2c3cd3504288d5203827c7bbc1f5d1d609c49ba3",
@@ -468,7 +503,7 @@
       "hasMarketData": true
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "TradeStation® (TradeStation®)",
       "symbol": "TradeStation®",
       "address": "0x5f5e1095db7bb58d07956f89b3b3a2b96db9eba3",
@@ -503,7 +538,7 @@
       "hasMarketData": true
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "MOCHIFROG",
       "symbol": "MOCHIFROG",
       "address": "0xa119693f4e624787de0bcc7a1208e3c64b3bbba3",
@@ -538,7 +573,42 @@
       "hasMarketData": true
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "name": "FRECATTIEWWW",
+      "symbol": "FRECATTIEWWW",
+      "address": "0xd314e58cd63bb71a465ef52fea1f7196eb608ba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0xd314e58cd63bb71a465ef52fea1f7196eb608ba3&chain=base",
+      "poolId": "0xa9c968652cae5009afdf5b1fbb8fd1ab800e21840fb3a3d5a0d2d728854deb2a",
+      "deployer": "0xb9a3825ae9108ea44a6cbdf41e0780157bd4e6dd",
+      "feeRecipient": "0xb9a3825ae9108ea44a6cbdf41e0780157bd4e6dd",
+      "launchTimestamp": 1797756678946,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 18,
       "name": "Kraken Deep",
       "symbol": "KRLDG",
       "address": "0xc703cf125c9f1cc761e99224d75eabcbd708dba3",
@@ -573,7 +643,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 17,
+      "rank": 19,
       "name": "Sovereign Gate",
       "symbol": "SOVGATE",
       "address": "0x118873ce9fca3c9896cacae93ed660f854d3dba3",
@@ -608,7 +678,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 18,
+      "rank": 20,
       "name": "Holdfast Assayer",
       "symbol": "HOLD",
       "address": "0x517a9d09d17517987a21a21c404076d5d46dcba3",
@@ -643,7 +713,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 19,
+      "rank": 21,
       "name": "Gas Tank",
       "symbol": "GTX",
       "address": "0x57211a5a7194b4f124f72b950d94e4e3b4643ba3",
@@ -678,7 +748,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 20,
+      "rank": 22,
       "name": "Boring Money",
       "symbol": "BMN",
       "address": "0x9feb685fa87293ace1db3fb7a9989bc035d52ba3",
@@ -713,7 +783,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 21,
+      "rank": 23,
       "name": "Kestrel Intelligence",
       "symbol": "KESTREL",
       "address": "0x90cbb371e73d0acfeb416f1b5565921b3a096ba3",
@@ -748,7 +818,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 22,
+      "rank": 24,
       "name": "Wickclinic",
       "symbol": "WICK",
       "address": "0x677bdef5fc602315a0db239faaf5689a64029ba3",
@@ -783,7 +853,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 23,
+      "rank": 25,
       "name": "Outlier Fence",
       "symbol": "OUTLR",
       "address": "0x76e63a8b013975f383eb03d72a04886e290e4ba3",
@@ -818,7 +888,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 24,
+      "rank": 26,
       "name": "Significance",
       "symbol": "SIGNF",
       "address": "0x385e457661a2e5b8a60be5d53135b0c0708f7ba3",
@@ -853,7 +923,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 25,
+      "rank": 27,
       "name": "Market Square",
       "symbol": "MKSQ",
       "address": "0xcbf07c90ac365054cfb291309bec693f5de60ba3",
@@ -888,7 +958,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 26,
+      "rank": 28,
       "name": "The Turbine",
       "symbol": "TURBINE",
       "address": "0x2c0e4cc62268578b44feb46151f624bbc8a4bba3",
@@ -923,7 +993,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 27,
+      "rank": 29,
       "name": "The Forge",
       "symbol": "TFRG",
       "address": "0x22bfb691cf595f92b54ab76c2cd710b6f6115ba3",
@@ -958,7 +1028,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 28,
+      "rank": 30,
       "name": "Interquartile",
       "symbol": "IQRNG",
       "address": "0x0c6bf0af8d68be0b6d7479558b13632223844ba3",
@@ -993,7 +1063,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 29,
+      "rank": 31,
       "name": "Quartile Gate",
       "symbol": "QRTG",
       "address": "0x65cf8567e623bd1bc24ff3f3ac975b06bba4aba3",
@@ -1028,7 +1098,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 30,
+      "rank": 32,
       "name": "Second Rung",
       "symbol": "RNGS",
       "address": "0xfeefd44d6fe85a5d48d76ad74a5a0093537c1ba3",
@@ -1063,7 +1133,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 31,
+      "rank": 33,
       "name": "Ladder of Light",
       "symbol": "LADLT",
       "address": "0xefc56bded94764fa60ad77009b88027cac393ba3",
@@ -1098,7 +1168,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 32,
+      "rank": 34,
       "name": "LadderField",
       "symbol": "LADD",
       "address": "0xee6cdda866d143c05ca8d95719f7c081c9f49ba3",
@@ -1133,7 +1203,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 33,
+      "rank": 35,
       "name": "Emberdrift 7",
       "symbol": "EMBR7",
       "address": "0x0122e788e1c20da328d469360b244b7bfef54ba3",
@@ -1168,7 +1238,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 34,
+      "rank": 36,
       "name": "Holdfast Nightwatch",
       "symbol": "NWCH26",
       "address": "0x41edbfa69f43797be4243210d7c1dc4fd3b50ba3",
@@ -1203,7 +1273,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 35,
+      "rank": 37,
       "name": "fgh",
       "symbol": "VBNM",
       "address": "0x1b93c776762ff29deb82eb93507b62a615e3ba5e",
@@ -1238,7 +1308,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 36,
+      "rank": 38,
       "name": "Productive Economy",
       "symbol": "PE",
       "address": "0x9eaa0cc3dc8c5e875fe698dba56bc44b8f782ba3",
@@ -1273,42 +1343,42 @@
       "hasMarketData": false
     },
     {
-      "rank": 37,
+      "rank": 39,
       "name": "ZRO",
       "symbol": "ZRO",
       "address": "0x9b1c1fcecb5580a1eb51cce299d3d5eb602feba3",
-      "pairAddress": "0xab4b7bbcd3c8dc3575fac39d4f9eff064020d24964eb0d98e3a089e04aa95273",
+      "pairAddress": null,
       "chain": "BASE",
       "protocol": "DOPPLER",
-      "dexId": "uniswap",
-      "priceUsd": "9.9470e-8",
+      "dexId": "doppler",
+      "priceUsd": "0",
       "priceChange24h": 0,
       "volume24h": 0,
       "volume1h": 0,
       "liquidityUsd": 0,
-      "fdv": 9947,
+      "fdv": 0,
       "txns24h": {
-        "buys": 1,
+        "buys": 0,
         "sells": 0
       },
       "safety": {
-        "safetyScore": 40,
-        "status": "HIGH_RISK",
+        "safetyScore": 35,
+        "status": "CAUTION",
         "flags": [
-          "CRITICAL_LOW_LIQUIDITY",
-          "LOW_TRANSACTION_COUNT"
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
         ]
       },
-      "dexUrl": "https://dexscreener.com/base/0xab4b7bbcd3c8dc3575fac39d4f9eff064020d24964eb0d98e3a089e04aa95273",
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0x9b1c1fcecb5580a1eb51cce299d3d5eb602feba3&chain=base",
       "poolId": "0xab4b7bbcd3c8dc3575fac39d4f9eff064020d24964eb0d98e3a089e04aa95273",
       "deployer": "0x8bc441326fff7658d0dd3987549b7cb631fecb4a",
       "feeRecipient": "0xffbe87856ebca31143a59b88db2726e773be7194",
       "launchTimestamp": 1797677712384,
-      "isNew": false,
+      "isNew": true,
       "hasMarketData": false
     },
     {
-      "rank": 38,
+      "rank": 40,
       "name": "Chatr Reboot",
       "symbol": "REBOOT",
       "address": "0xca53ef4cfb4dc48cdd7fcbe908766aecfb794ba3",
@@ -1339,76 +1409,6 @@
       "deployer": "0x5a7df5b5437e8c375e23b23d50109ffb048b6275",
       "feeRecipient": "0x5a7df5b5437e8c375e23b23d50109ffb048b6275",
       "launchTimestamp": 1797653074501,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 39,
-      "name": "Derivatives (coingecko)",
-      "symbol": "coingecko",
-      "address": "0x75ee82fafebd239d1075ee72bebe8eda34d65ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x75ee82fafebd239d1075ee72bebe8eda34d65ba3&chain=base",
-      "poolId": "0xd43616edc6f6ed36f84af15dd17fb909299321ae388a1ed0e68cda31b5f64a04",
-      "deployer": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
-      "feeRecipient": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
-      "launchTimestamp": 1797650018871,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 40,
-      "name": "PrePunks",
-      "symbol": "PREPUNKS",
-      "address": "0x2cef657af3ac5612630f923c985858cd7570aba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x2cef657af3ac5612630f923c985858cd7570aba3&chain=base",
-      "poolId": "0x008772bc8130560416344bb01ee33ac223559eddd8fb4a6402367c89805de465",
-      "deployer": "0x376bec80bfa2896c968d00e3e71c80be1fc9c5b8",
-      "feeRecipient": "0x376bec80bfa2896c968d00e3e71c80be1fc9c5b8",
-      "launchTimestamp": 1797648907651,
       "isNew": true,
       "hasMarketData": false
     }
