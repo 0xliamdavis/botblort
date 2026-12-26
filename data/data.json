@@ -2,7 +2,7 @@
   "meta": {
     "engine": "BlortBot Bankr Telemetry Terminal v2.6",
     "targetOrigin": "Bankr API + DexScreener",
-    "updatedAt": "2026-12-26T18:17:42.059Z",
+    "updatedAt": "2026-12-26T22:07:21.868Z",
     "builder": "@0xliamdavis",
     "botAccount": "@BotBlort",
     "targetChain": "BASE",
@@ -10,65 +10,132 @@
   },
   "summary": {
     "totalAnalyzed": 40,
-    "withMarketData": 5,
-    "safeTokensCount": 2,
+    "withMarketData": 12,
+    "safeTokensCount": 8,
     "highRiskCount": 3,
-    "totalWhaleAlerts": 2
+    "totalWhaleAlerts": 4
   },
   "tokens": [
     {
       "rank": 1,
-      "name": "Reflecto",
-      "symbol": "Reflecto",
-      "address": "0xa69b6a615867c81d21f5dbbd3358d27425411ba3",
-      "pairAddress": "0x113cb37be4c7c8398f5bb76821d42b7307a1ae1fd8ab8f0531fdd9e0309753b2",
+      "name": "agentc-20",
+      "symbol": "AGTC",
+      "address": "0x465e32270571a899532af593eed874e436e91ba3",
+      "pairAddress": "0x3db863685b35586366bb3edc07ba96f0a5924919cfc12034eaf81dd8d6ae4aca",
       "chain": "BASE",
       "protocol": "DOPPLER",
       "dexId": "uniswap",
-      "priceUsd": "1.8210e-7",
-      "priceChange24h": 68.72,
-      "volume24h": 165674.49,
-      "volume1h": 232.64,
-      "liquidityUsd": 18081.59,
-      "fdv": 18215,
+      "priceUsd": "1.9890e-7",
+      "priceChange24h": 45.69,
+      "volume24h": 21283.97,
+      "volume1h": 1356.86,
+      "liquidityUsd": 16749.91,
+      "fdv": 19892,
       "txns24h": {
-        "buys": 709,
-        "sells": 695
+        "buys": 126,
+        "sells": 103
       },
       "safety": {
-        "safetyScore": 70,
+        "safetyScore": 90,
         "status": "SAFE",
         "flags": [
-          "MEDIUM_LIQUIDITY",
-          "HIGH_VOLATILITY_RATIO"
+          "MEDIUM_LIQUIDITY"
         ]
       },
-      "dexUrl": "https://dexscreener.com/base/0x113cb37be4c7c8398f5bb76821d42b7307a1ae1fd8ab8f0531fdd9e0309753b2",
-      "poolId": "0x113cb37be4c7c8398f5bb76821d42b7307a1ae1fd8ab8f0531fdd9e0309753b2",
-      "deployer": "0xa50d070481c121641c5a4c52edd7649a15c8f77f",
-      "feeRecipient": "0xdb093933452aef4bd254d45f54d5b67fe399a86c",
-      "launchTimestamp": 1798295443240,
+      "dexUrl": "https://dexscreener.com/base/0x3db863685b35586366bb3edc07ba96f0a5924919cfc12034eaf81dd8d6ae4aca",
+      "poolId": "0x3db863685b35586366bb3edc07ba96f0a5924919cfc12034eaf81dd8d6ae4aca",
+      "deployer": "0x1850a26870df5ac6e3c33a1e3c91f1e459abdd76",
+      "feeRecipient": "0x1850a26870df5ac6e3c33a1e3c91f1e459abdd76",
+      "launchTimestamp": 1798311533345,
       "isNew": true,
       "hasMarketData": true
     },
     {
       "rank": 2,
-      "name": "LexityQuantum",
-      "symbol": "Lexity",
-      "address": "0xf715ccd83671cda5d49c3d71acc6f636b82b4ba3",
-      "pairAddress": "0x0dbec53b2df83142a00639e0b4157799c4c0c984b750ca3ab258debfd534fec6",
+      "name": "UTOPIA",
+      "symbol": "UTOPIA",
+      "address": "0xf8093e8453c38faa5219463cc51f7fc69ce6fba3",
+      "pairAddress": "0x37b810fcd04f057f4a81018a1c76bfd164c64389d03985746f708f41ce6b1913",
       "chain": "BASE",
       "protocol": "DOPPLER",
       "dexId": "uniswap",
-      "priceUsd": "9.9140e-8",
-      "priceChange24h": -27.13,
-      "volume24h": 313.3,
+      "priceUsd": "1.0250e-7",
+      "priceChange24h": -8.58,
+      "volume24h": 18716.95,
       "volume1h": 0,
-      "liquidityUsd": 8450.45,
-      "fdv": 9914,
+      "liquidityUsd": 8722.88,
+      "fdv": 10255,
+      "txns24h": {
+        "buys": 100,
+        "sells": 69
+      },
+      "safety": {
+        "safetyScore": 90,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x37b810fcd04f057f4a81018a1c76bfd164c64389d03985746f708f41ce6b1913",
+      "poolId": "0x37b810fcd04f057f4a81018a1c76bfd164c64389d03985746f708f41ce6b1913",
+      "deployer": "0x282f33b7059c00fa668c1f55f805c4fab992f439",
+      "feeRecipient": "0x8794fe93c2b737f2f3cd4463de04882af412679f",
+      "launchTimestamp": 1798309794259,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 3,
+      "name": "Bankrdock",
+      "symbol": "DOCK",
+      "address": "0x22ad4b0a9dc1bc9bf2bf4b0c8dbe0a94ab430ba3",
+      "pairAddress": "0x805446aac7e816cbf864b904494ceeedb757878845b09b0a3baa102724ed831e",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "1.5420e-7",
+      "priceChange24h": 38.56,
+      "volume24h": 2296.39,
+      "volume1h": 2296.39,
+      "liquidityUsd": 13062.52,
+      "fdv": 15428,
+      "txns24h": {
+        "buys": 25,
+        "sells": 11
+      },
+      "safety": {
+        "safetyScore": 90,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x805446aac7e816cbf864b904494ceeedb757878845b09b0a3baa102724ed831e",
+      "poolId": "0x805446aac7e816cbf864b904494ceeedb757878845b09b0a3baa102724ed831e",
+      "deployer": "0x502d4e2e83936c4b755913562ac466951f65680a",
+      "feeRecipient": "0x502d4e2e83936c4b755913562ac466951f65680a",
+      "launchTimestamp": 1798320941912,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 4,
+      "name": "Hetcy",
+      "symbol": "ETCH",
+      "address": "0x3c96859c69d9cb44a4591ca3b17e317bb42d0ba3",
+      "pairAddress": "0xf20bd44e5906818b9276a302ccdfbfb401b66d4c8a65fd1f437ff503efa8bce6",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.8440e-8",
+      "priceChange24h": -14.21,
+      "volume24h": 375.01,
+      "volume1h": 0,
+      "liquidityUsd": 8373.14,
+      "fdv": 9845,
       "txns24h": {
         "buys": 3,
-        "sells": 1
+        "sells": 3
       },
       "safety": {
         "safetyScore": 75,
@@ -78,86 +145,86 @@
           "LOW_TRANSACTION_COUNT"
         ]
       },
-      "dexUrl": "https://dexscreener.com/base/0x0dbec53b2df83142a00639e0b4157799c4c0c984b750ca3ab258debfd534fec6",
-      "poolId": "0x0dbec53b2df83142a00639e0b4157799c4c0c984b750ca3ab258debfd534fec6",
-      "deployer": "0xc6e4a07ac147bbca6343c1e4634ac1c20c954ec8",
-      "feeRecipient": "0xba3c1a167df3487c864c76382d1cea3fb6fc1e59",
-      "launchTimestamp": 1798296591131,
-      "isNew": true,
-      "hasMarketData": true
-    },
-    {
-      "rank": 3,
-      "name": "Perplexity",
-      "symbol": "Perplexity",
-      "address": "0xda209c627ef1b1d2a3a49dea0edb40d21e5adba3",
-      "pairAddress": "0x15af93c157a09b75bb6f54425abfc14fe7583ce170f459eefac5616d415b8a86",
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "uniswap",
-      "priceUsd": "2.4710e-8",
-      "priceChange24h": -24.74,
-      "volume24h": 221.13,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 2472,
-      "txns24h": {
-        "buys": 3,
-        "sells": 3
-      },
-      "safety": {
-        "safetyScore": 40,
-        "status": "HIGH_RISK",
-        "flags": [
-          "CRITICAL_LOW_LIQUIDITY",
-          "LOW_TRANSACTION_COUNT"
-        ]
-      },
-      "dexUrl": "https://dexscreener.com/base/0x15af93c157a09b75bb6f54425abfc14fe7583ce170f459eefac5616d415b8a86",
-      "poolId": "0x15af93c157a09b75bb6f54425abfc14fe7583ce170f459eefac5616d415b8a86",
-      "deployer": "0x77679a07ffe6f69fdcbb6858a2e1b0e46d57da82",
-      "feeRecipient": "0xa663f2925ff46e27ecf83a15ea2b12597322395e",
-      "launchTimestamp": 1798296821310,
-      "isNew": true,
-      "hasMarketData": true
-    },
-    {
-      "rank": 4,
-      "name": "Clawd Code",
-      "symbol": "CLAWD",
-      "address": "0x04a1e566677c5c731f3fee56a79f0d291e2a6ba3",
-      "pairAddress": "0x934f41c2e173f127c500c5de590f35ac74ab7fe688bdf66b44e53e362086ca78",
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "uniswap",
-      "priceUsd": "9.8450e-8",
-      "priceChange24h": -6.75,
-      "volume24h": 61.48,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 9845,
-      "txns24h": {
-        "buys": 1,
-        "sells": 1
-      },
-      "safety": {
-        "safetyScore": 40,
-        "status": "HIGH_RISK",
-        "flags": [
-          "CRITICAL_LOW_LIQUIDITY",
-          "LOW_TRANSACTION_COUNT"
-        ]
-      },
-      "dexUrl": "https://dexscreener.com/base/0x934f41c2e173f127c500c5de590f35ac74ab7fe688bdf66b44e53e362086ca78",
-      "poolId": "0x934f41c2e173f127c500c5de590f35ac74ab7fe688bdf66b44e53e362086ca78",
-      "deployer": "0xcf1ea91aaccf077f01cd2647e2d4d91a7f04624b",
-      "feeRecipient": "0xcf1ea91aaccf077f01cd2647e2d4d91a7f04624b",
-      "launchTimestamp": 1798298468978,
+      "dexUrl": "https://dexscreener.com/base/0xf20bd44e5906818b9276a302ccdfbfb401b66d4c8a65fd1f437ff503efa8bce6",
+      "poolId": "0xf20bd44e5906818b9276a302ccdfbfb401b66d4c8a65fd1f437ff503efa8bce6",
+      "deployer": "0x3eecad768c2a8863b88f761f48dd3c5f5ee8155a",
+      "feeRecipient": "0x3eecad768c2a8863b88f761f48dd3c5f5ee8155a",
+      "launchTimestamp": 1798318030978,
       "isNew": true,
       "hasMarketData": true
     },
     {
       "rank": 5,
+      "name": "agentc-20",
+      "symbol": "AGTC",
+      "address": "0x1024a370719f19a838a4d7ccdaba894916acbba3",
+      "pairAddress": "0x25b622c6aa023f8e59636d6594ea4285ab12f57fff8e3377596a91333ddbdd33",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.8380e-8",
+      "priceChange24h": -10.3,
+      "volume24h": 99.36,
+      "volume1h": 0,
+      "liquidityUsd": 8362.39,
+      "fdv": 9838,
+      "txns24h": {
+        "buys": 3,
+        "sells": 2
+      },
+      "safety": {
+        "safetyScore": 75,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x25b622c6aa023f8e59636d6594ea4285ab12f57fff8e3377596a91333ddbdd33",
+      "poolId": "0x25b622c6aa023f8e59636d6594ea4285ab12f57fff8e3377596a91333ddbdd33",
+      "deployer": "0x7ef1f66448e5daf592d55bc8eb82430109213be1",
+      "feeRecipient": "0xffbe87856ebca31143a59b88db2726e773be7194",
+      "launchTimestamp": 1798312295621,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 6,
+      "name": "Sairi",
+      "symbol": "Sairi",
+      "address": "0x2c558abe14aee29f956b19e8ac89913dad102ba3",
+      "pairAddress": "0x79dfe7a894ec550452679a481f6d32a92fc071e89b8f41784f6776acf2b1dced",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "2.4710e-8",
+      "priceChange24h": -25.08,
+      "volume24h": 64.78,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 2471,
+      "txns24h": {
+        "buys": 2,
+        "sells": 2
+      },
+      "safety": {
+        "safetyScore": 40,
+        "status": "HIGH_RISK",
+        "flags": [
+          "CRITICAL_LOW_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x79dfe7a894ec550452679a481f6d32a92fc071e89b8f41784f6776acf2b1dced",
+      "poolId": "0x79dfe7a894ec550452679a481f6d32a92fc071e89b8f41784f6776acf2b1dced",
+      "deployer": "0x77679a07ffe6f69fdcbb6858a2e1b0e46d57da82",
+      "feeRecipient": "0x8794fe93c2b737f2f3cd4463de04882af412679f",
+      "launchTimestamp": 1798311995497,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 7,
       "name": "test",
       "symbol": "TEST",
       "address": "0x82e6911dd423b2b12816fbf8d58a0e8a20bffba3",
@@ -188,11 +255,396 @@
       "deployer": "0x282f33b7059c00fa668c1f55f805c4fab992f439",
       "feeRecipient": "0x282f33b7059c00fa668c1f55f805c4fab992f439",
       "launchTimestamp": 1798299572329,
+      "isNew": false,
+      "hasMarketData": true
+    },
+    {
+      "rank": 8,
+      "name": "Plug In Jolly",
+      "symbol": "PLUGJOLLY",
+      "address": "0xe611495df144b255d14e590f9cd994f2f9975ba3",
+      "pairAddress": "0x8831db77390aaa62c1abeac804695cefc30d4a066c328142d4318fed2f9151c6",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.8190e-8",
+      "priceChange24h": -0.63,
+      "volume24h": 0.77,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 9819,
+      "txns24h": {
+        "buys": 1,
+        "sells": 1
+      },
+      "safety": {
+        "safetyScore": 40,
+        "status": "HIGH_RISK",
+        "flags": [
+          "CRITICAL_LOW_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x8831db77390aaa62c1abeac804695cefc30d4a066c328142d4318fed2f9151c6",
+      "poolId": "0x8831db77390aaa62c1abeac804695cefc30d4a066c328142d4318fed2f9151c6",
+      "deployer": "0x37ed9f709335c2ff6f859d4277856b8eb68172c0",
+      "feeRecipient": "0x37ed9f709335c2ff6f859d4277856b8eb68172c0",
+      "launchTimestamp": 1798309141728,
       "isNew": true,
       "hasMarketData": true
     },
     {
-      "rank": 6,
+      "rank": 9,
+      "name": "J.P. MORGAN REAL ESTATE INCOME TRUST, INC. (Prospectus)",
+      "symbol": "Prospectus",
+      "address": "0xf7eab4708a51dae9ae6c128f1fbe8eaacbbc6ba3",
+      "pairAddress": "0x6df2370c37a3f615a24a11778c5790e30d65a030bcfbbee82304457668a7300e",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.9860e-8",
+      "priceChange24h": 0,
+      "volume24h": 0.01,
+      "volume1h": 0.01,
+      "liquidityUsd": 8488.81,
+      "fdv": 9987,
+      "txns24h": {
+        "buys": 1,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 75,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x6df2370c37a3f615a24a11778c5790e30d65a030bcfbbee82304457668a7300e",
+      "poolId": "0x6df2370c37a3f615a24a11778c5790e30d65a030bcfbbee82304457668a7300e",
+      "deployer": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
+      "feeRecipient": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
+      "launchTimestamp": 1798320396276,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 10,
+      "name": "JPMREIT (JPMREIT)",
+      "symbol": "JPMREIT",
+      "address": "0xa3070334582ca45c8cb3441807f9bb4801352ba3",
+      "pairAddress": "0x883de3defb989f54a5d69c8adb4b5653b81aec6a23bbca95e47fdd597018b0ee",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.7980e-8",
+      "priceChange24h": 0,
+      "volume24h": 0.01,
+      "volume1h": 0.01,
+      "liquidityUsd": 8328.78,
+      "fdv": 9799,
+      "txns24h": {
+        "buys": 1,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 75,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x883de3defb989f54a5d69c8adb4b5653b81aec6a23bbca95e47fdd597018b0ee",
+      "poolId": "0x883de3defb989f54a5d69c8adb4b5653b81aec6a23bbca95e47fdd597018b0ee",
+      "deployer": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
+      "feeRecipient": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
+      "launchTimestamp": 1798319513197,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 11,
+      "name": "qddd",
+      "symbol": "qddd",
+      "address": "0x57c2b9798001751489030faf7bdbf50c34d33ba3",
+      "pairAddress": "0x0ba08b1b5ac90663815df2b9d25f98b478b98e07e229c9cf41f78d7b959b3206",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "2.4770e-8",
+      "priceChange24h": 0,
+      "volume24h": 0.01,
+      "volume1h": 0,
+      "liquidityUsd": 2106.24,
+      "fdv": 2478,
+      "txns24h": {
+        "buys": 1,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 60,
+        "status": "CAUTION",
+        "flags": [
+          "LOW_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x0ba08b1b5ac90663815df2b9d25f98b478b98e07e229c9cf41f78d7b959b3206",
+      "poolId": "0x0ba08b1b5ac90663815df2b9d25f98b478b98e07e229c9cf41f78d7b959b3206",
+      "deployer": "0x67ba0f7c4b57adcf3fb95cc0bf8f76f44d4bebcc",
+      "feeRecipient": "0x67ba0f7c4b57adcf3fb95cc0bf8f76f44d4bebcc",
+      "launchTimestamp": 1798313226765,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 12,
+      "name": "J.P. Morgan Asset Management (JPMAM)",
+      "symbol": "JPMAM",
+      "address": "0x435d5252fafba3e8204553361d337c5657498ba3",
+      "pairAddress": "0x756fd4384e43d64db1d75fe7e3b6a22e435bf7ba180ad13e7e92a2b9e51fb776",
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "uniswap",
+      "priceUsd": "9.8130e-8",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 8341.65,
+      "fdv": 9814,
+      "txns24h": {
+        "buys": 1,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 75,
+        "status": "SAFE",
+        "flags": [
+          "MEDIUM_LIQUIDITY",
+          "LOW_TRANSACTION_COUNT"
+        ]
+      },
+      "dexUrl": "https://dexscreener.com/base/0x756fd4384e43d64db1d75fe7e3b6a22e435bf7ba180ad13e7e92a2b9e51fb776",
+      "poolId": "0x756fd4384e43d64db1d75fe7e3b6a22e435bf7ba180ad13e7e92a2b9e51fb776",
+      "deployer": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
+      "feeRecipient": "0xcde22ee008ca9509be4ecda1cae5ee996ded5305",
+      "launchTimestamp": 1798322313957,
+      "isNew": true,
+      "hasMarketData": true
+    },
+    {
+      "rank": 13,
+      "name": "Bread Observatory",
+      "symbol": "BREADOBS",
+      "address": "0xb88d34aedc3ec98598ab48a58fd415b15c898ba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0xb88d34aedc3ec98598ab48a58fd415b15c898ba3&chain=base",
+      "poolId": "0xb1a2c4d7b4bd66dae99b8c154d7e6f41628f7503a6e2abfc959aa612ec11aa44",
+      "deployer": "0xda00c6610bcd8b5b338edc79b78c34b8744f6f8d",
+      "feeRecipient": "0x7a3e312ec6e20a9f62fe2405938eb9060312e334",
+      "launchTimestamp": 1798321771917,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 14,
+      "name": "bankr Szn",
+      "symbol": "bankr Szn",
+      "address": "0x2780b4051c15a086fdc6dbb4efe0da731458dba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0x2780b4051c15a086fdc6dbb4efe0da731458dba3&chain=base",
+      "poolId": "0x572f9f130735c130e30d73152642820052582f0789662733f9f22e60448fa093",
+      "deployer": "0x0545c6ed9eaa56eacb268798b68cd869c3aa538c",
+      "feeRecipient": "0x0545c6ed9eaa56eacb268798b68cd869c3aa538c",
+      "launchTimestamp": 1798319426185,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 15,
+      "name": "agentc-20",
+      "symbol": "AGTC",
+      "address": "0x5ca87236cac2ca80a09cdb66f13d08fea639bba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0x5ca87236cac2ca80a09cdb66f13d08fea639bba3&chain=base",
+      "poolId": "0xa59b6ef7cc9886c76e2d4f696038720f3da011ad493aeaa272397e72253498a2",
+      "deployer": "0x7ef1f66448e5daf592d55bc8eb82430109213be1",
+      "feeRecipient": "0xffbe87856ebca31143a59b88db2726e773be7194",
+      "launchTimestamp": 1798312519991,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 16,
+      "name": "dokks",
+      "symbol": "dks",
+      "address": "0x3cbe4f50c507266587ceef03518881a265cd9ba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0x3cbe4f50c507266587ceef03518881a265cd9ba3&chain=base",
+      "poolId": "0x777c8d894ceb46f29dbd706fba55a3c144f593db5195f2b4111e0e56c0d3265c",
+      "deployer": "0x4f5b1e8061031cd339aa429b4944935b9923f98b",
+      "feeRecipient": "0x4f5b1e8061031cd339aa429b4944935b9923f98b",
+      "launchTimestamp": 1798311466234,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 17,
+      "name": "DOKIVA",
+      "symbol": "KIVA",
+      "address": "0xc347836f8bc19e804995d3330466700578015ba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0xc347836f8bc19e804995d3330466700578015ba3&chain=base",
+      "poolId": "0x92e539249bc5f3eb6bcc78d2ca43b6cb65b4b39db861445c0b3ffb0df525effc",
+      "deployer": "0x2fb32f39ba479d7139f3b44c39eb68796444f5c5",
+      "feeRecipient": "0x2fb32f39ba479d7139f3b44c39eb68796444f5c5",
+      "launchTimestamp": 1798309980714,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 18,
+      "name": "Dokiva",
+      "symbol": "Dokiva",
+      "address": "0xb6021c78caec8054b10d266e060f3cf9252a0ba3",
+      "pairAddress": null,
+      "chain": "BASE",
+      "protocol": "DOPPLER",
+      "dexId": "doppler",
+      "priceUsd": "0",
+      "priceChange24h": 0,
+      "volume24h": 0,
+      "volume1h": 0,
+      "liquidityUsd": 0,
+      "fdv": 0,
+      "txns24h": {
+        "buys": 0,
+        "sells": 0
+      },
+      "safety": {
+        "safetyScore": 35,
+        "status": "CAUTION",
+        "flags": [
+          "NEW_LAUNCH",
+          "NO_MARKET_DATA_YET"
+        ]
+      },
+      "dexUrl": "https://bankr.bot/terminal/trade?out=0xb6021c78caec8054b10d266e060f3cf9252a0ba3&chain=base",
+      "poolId": "0x6939d6290b68252e3191ed55b4529138a97b0b710a1d4eab9bf4d7da2a3aa0b1",
+      "deployer": "0x2fb32f39ba479d7139f3b44c39eb68796444f5c5",
+      "feeRecipient": "0x2fb32f39ba479d7139f3b44c39eb68796444f5c5",
+      "launchTimestamp": 1798309807042,
+      "isNew": true,
+      "hasMarketData": false
+    },
+    {
+      "rank": 19,
       "name": "Crimepad",
       "symbol": "Crimepad",
       "address": "0x6f402303e9579a732d23c0ae1fdd7d6c044d7ba3",
@@ -227,7 +679,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 7,
+      "rank": 20,
       "name": "EchoReevy",
       "symbol": "ECRV",
       "address": "0x6f213f617476d42b112f9ca777910f0a1317fba3",
@@ -262,7 +714,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 8,
+      "rank": 21,
       "name": "New Eden Land",
       "symbol": "NEWEDEN",
       "address": "0x22863af292892dcd3be81291ac8ec8de6dfe8ba3",
@@ -297,7 +749,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 9,
+      "rank": 22,
       "name": "PERFECTO",
       "symbol": "PERFECTO",
       "address": "0x30da73bee1d44a8f9599e4a17e5ea756274c0ba3",
@@ -332,7 +784,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 10,
+      "rank": 23,
       "name": "PPLX finance",
       "symbol": "PPLX",
       "address": "0x1dc4f185154cd535227219b80741b3b3b3224ba3",
@@ -367,7 +819,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 11,
+      "rank": 24,
       "name": "Reflecto",
       "symbol": "Reflecto",
       "address": "0xbb6a9362e4bc3d514479de7bbb47de25ec59aba3",
@@ -402,7 +854,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 12,
+      "rank": 25,
       "name": "Plug In Jolly",
       "symbol": "PLUGJOLLY",
       "address": "0x93dde0a2d93212dffc13af1464f1990f82d3fba3",
@@ -437,7 +889,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 13,
+      "rank": 26,
       "name": "PLUG IN JOLLY",
       "symbol": "PLUGJOLLY",
       "address": "0x1843be6343450e9d2022be03419e5f4d2f760ba3",
@@ -472,7 +924,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 14,
+      "rank": 27,
       "name": "ZK-2025",
       "symbol": "ZK2025",
       "address": "0x7581f612f48dd7c38d2c2e37e17858eccee84ba3",
@@ -507,7 +959,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 15,
+      "rank": 28,
       "name": "Superminter",
       "symbol": "Superminter",
       "address": "0x01a850f762c192d6e818bb6a7ed891a95c5f3ba3",
@@ -542,7 +994,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 16,
+      "rank": 29,
       "name": "QuantumCAT",
       "symbol": "QCAT",
       "address": "0x59050fc64494beb288a0ad8cea6294738af0fba3",
@@ -577,7 +1029,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 17,
+      "rank": 30,
       "name": "Zaire Franklin",
       "symbol": "ZAIR",
       "address": "0xcd57dd4b4c4becdf650b2c0a3463b3bf80aa3ba3",
@@ -612,7 +1064,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 18,
+      "rank": 31,
       "name": "MINKS",
       "symbol": "MINKS",
       "address": "0x254f1b89c08d2db393c7032b26ad794f4ed7eba3",
@@ -647,7 +1099,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 19,
+      "rank": 32,
       "name": "PATTYICE",
       "symbol": "PATTYICE",
       "address": "0xd7be76773c8e0dfa76d081150e8a567f67028ba3",
@@ -682,7 +1134,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 20,
+      "rank": 33,
       "name": "ROTTRE",
       "symbol": "ROTTRE",
       "address": "0xd478908bf2c275fcb23e525a3a5f3807e4f51ba3",
@@ -717,7 +1169,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 21,
+      "rank": 34,
       "name": "BlastTerminal",
       "symbol": "BLAST",
       "address": "0x58fa87d8b993bc19bd9fed766b79ca42c944fba3",
@@ -752,7 +1204,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 22,
+      "rank": 35,
       "name": "WETV BANKR",
       "symbol": "WETV",
       "address": "0x7a06c4a0f9351524bb13cee0294a17df6e20fba3",
@@ -787,7 +1239,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 23,
+      "rank": 36,
       "name": "OKEDEV",
       "symbol": "OKEDEV",
       "address": "0x6fd6c90909d151f883901293b960d7579b8daba3",
@@ -822,7 +1274,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 24,
+      "rank": 37,
       "name": "HappyWanAI",
       "symbol": "Wane",
       "address": "0x0c89583237edb2ec9e47ddd1baa1981862d4fba3",
@@ -857,7 +1309,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 25,
+      "rank": 38,
       "name": "FlovaAI",
       "symbol": "Flova",
       "address": "0x33a40d03025dd2d87934aeb72c34b69fc7dedba3",
@@ -892,7 +1344,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 26,
+      "rank": 39,
       "name": "SavageFinance",
       "symbol": "Savage",
       "address": "0x2fd4e943c367a2e7b3424d7865533a0244799ba3",
@@ -927,7 +1379,7 @@
       "hasMarketData": false
     },
     {
-      "rank": 27,
+      "rank": 40,
       "name": "T-REX Letheium",
       "symbol": "TREX",
       "address": "0x99600a2067274901cbc0140889cc4e2e0ae55ba3",
@@ -960,489 +1412,60 @@
       "launchTimestamp": 1798299632658,
       "isNew": true,
       "hasMarketData": false
-    },
-    {
-      "rank": 28,
-      "name": "STARB",
-      "symbol": "STARB",
-      "address": "0xc671c4c7ab7753142a8b20347b420111a3b64ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0xc671c4c7ab7753142a8b20347b420111a3b64ba3&chain=base",
-      "poolId": "0xaa1557f952f4be4997ef4c47cc2c24e4a92e9633784012015034d260529d0b90",
-      "deployer": "0x1aa1b2177976a0f6efb23256390f5c259734d385",
-      "feeRecipient": "0xb5a6bf06c9c4b082a339a6b9c56cda442c032d97",
-      "launchTimestamp": 1798299479268,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 29,
-      "name": "ChipsMaxximus",
-      "symbol": "Chips",
-      "address": "0x4a6ddbdf6055b8f5c1959be6d4ec0e30541caba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x4a6ddbdf6055b8f5c1959be6d4ec0e30541caba3&chain=base",
-      "poolId": "0x681663fac7d01b1904fce2682a58bdfd5e0bf27b65fee7b2508ac3ec9e78cae9",
-      "deployer": "0xf94487a61025ee039165e0137cd3447f1e9d5ac5",
-      "feeRecipient": "0x324147d2424d6100f843d1805d212389d87a9f73",
-      "launchTimestamp": 1798299127758,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 30,
-      "name": "JellyQuantum",
-      "symbol": "Jelly",
-      "address": "0x3146a71e3ddb75096eb5c1542e3293f473deaba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x3146a71e3ddb75096eb5c1542e3293f473deaba3&chain=base",
-      "poolId": "0x2f4cb7ac16c32f781c73c0913dcdb3f675ca5dfa29082fa8c7a62e4e5cc5ca34",
-      "deployer": "0xf94487a61025ee039165e0137cd3447f1e9d5ac5",
-      "feeRecipient": "0x324147d2424d6100f843d1805d212389d87a9f73",
-      "launchTimestamp": 1798298995030,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 31,
-      "name": "Staffa.ohm",
-      "symbol": "Staffa",
-      "address": "0x14cb60a63930472f7ff2dd396bd8c04f05af7ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x14cb60a63930472f7ff2dd396bd8c04f05af7ba3&chain=base",
-      "poolId": "0x62ab8993bb70e4d4897e397846c1f228f0fcddc5d5e09e46361d5fbadaba49cb",
-      "deployer": "0xf94487a61025ee039165e0137cd3447f1e9d5ac5",
-      "feeRecipient": "0x324147d2424d6100f843d1805d212389d87a9f73",
-      "launchTimestamp": 1798298880355,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 32,
-      "name": "InkonChain",
-      "symbol": "Inkon",
-      "address": "0x2407744e02aed683469330aa3e75a33d65aefba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x2407744e02aed683469330aa3e75a33d65aefba3&chain=base",
-      "poolId": "0xa5d7a5211f26e92e1831a18e17aaab9bdc0cf90e33a6d12eb932a9aed1b6ba5d",
-      "deployer": "0x1ce7f65c1796bb31368ac9e3d2eded7a7a9597e5",
-      "feeRecipient": "0x8187f7396cdb035a57af780a6772e5386b7cef85",
-      "launchTimestamp": 1798298632075,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 33,
-      "name": "ClaudeReverse",
-      "symbol": "Claude",
-      "address": "0x3a0cbb3752ee8bc688e265ec2bbdbe2145e0dba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x3a0cbb3752ee8bc688e265ec2bbdbe2145e0dba3&chain=base",
-      "poolId": "0x99df0f5206b7dfe9d352a0390c770b4a4a83a12ddcb1655a14c20f9cced74ca3",
-      "deployer": "0x1ce7f65c1796bb31368ac9e3d2eded7a7a9597e5",
-      "feeRecipient": "0x8187f7396cdb035a57af780a6772e5386b7cef85",
-      "launchTimestamp": 1798298527382,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 34,
-      "name": "RIVVET",
-      "symbol": "RIVV",
-      "address": "0x02e5d6894a1bf092e52124add297f4131bc58ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x02e5d6894a1bf092e52124add297f4131bc58ba3&chain=base",
-      "poolId": "0xc7142fa9f08dbb3820c87165f6b6ff34268225c39f52bde5eb055e29e5c2143f",
-      "deployer": "0x1ce7f65c1796bb31368ac9e3d2eded7a7a9597e5",
-      "feeRecipient": "0x8187f7396cdb035a57af780a6772e5386b7cef85",
-      "launchTimestamp": 1798298341172,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 35,
-      "name": "TripStock",
-      "symbol": "Rippel",
-      "address": "0x3b4244821ed2177aa79580751fefbccb0031bba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x3b4244821ed2177aa79580751fefbccb0031bba3&chain=base",
-      "poolId": "0x0329887800313d9e7a5e8630d95f7028f22dd676e5bf6514108867781fad9543",
-      "deployer": "0x71cee676ced3143de193cde703790a0a9173de9d",
-      "feeRecipient": "0xa677300104610097641a857e0adc04420f4b41d7",
-      "launchTimestamp": 1798298014352,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 36,
-      "name": "FrameBOX",
-      "symbol": "FRAME",
-      "address": "0xa4855818db50d16de043e5cc8f04864dda136ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0xa4855818db50d16de043e5cc8f04864dda136ba3&chain=base",
-      "poolId": "0x823e76338c2210e3968f975d365e270436d1a05849fb47d58c147f5ef07e5b35",
-      "deployer": "0x71cee676ced3143de193cde703790a0a9173de9d",
-      "feeRecipient": "0xa677300104610097641a857e0adc04420f4b41d7",
-      "launchTimestamp": 1798297904100,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 37,
-      "name": "Quantum Reflecto",
-      "symbol": "QREF",
-      "address": "0xe04c35c94684eb15f376aa3d4d735744cb890ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0xe04c35c94684eb15f376aa3d4d735744cb890ba3&chain=base",
-      "poolId": "0x326b1c4701bb59a8b597d9514536f6123bb1d10cd78f034c5b554f98f0c60e32",
-      "deployer": "0xe121286b98789027deb59108026737a4675850d7",
-      "feeRecipient": "0x800d2d1b1301a1432044c4e786fabbdf12549f7e",
-      "launchTimestamp": 1798297654553,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 38,
-      "name": "UseTAPP",
-      "symbol": "TAPP",
-      "address": "0x8c83e8672cc3a839dc0c7692b38d08c18ee45ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x8c83e8672cc3a839dc0c7692b38d08c18ee45ba3&chain=base",
-      "poolId": "0x04ea2fff00652896650f8e691755d493bc95be49c012d14da6811152aa95490f",
-      "deployer": "0x86220fa0e9eebf210a9484487e77e470e678362d",
-      "feeRecipient": "0xa1c1ed3d93c92daf2de137d4ff0ac511f68b8fd6",
-      "launchTimestamp": 1798297609511,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 39,
-      "name": "LeniumCapital",
-      "symbol": "Lenium",
-      "address": "0x9f4f0ab173baa35bc6af3a739c384e40b15b2ba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0x9f4f0ab173baa35bc6af3a739c384e40b15b2ba3&chain=base",
-      "poolId": "0x6d7323b37085dca87bac9440dcb0cf288f3f47ff772c77527365866b212f3e07",
-      "deployer": "0x86220fa0e9eebf210a9484487e77e470e678362d",
-      "feeRecipient": "0xa1c1ed3d93c92daf2de137d4ff0ac511f68b8fd6",
-      "launchTimestamp": 1798297476550,
-      "isNew": true,
-      "hasMarketData": false
-    },
-    {
-      "rank": 40,
-      "name": "Perplexity's",
-      "symbol": "PRX",
-      "address": "0xf8536c898ecf4c37d00521daab47a5b692cbeba3",
-      "pairAddress": null,
-      "chain": "BASE",
-      "protocol": "DOPPLER",
-      "dexId": "doppler",
-      "priceUsd": "0",
-      "priceChange24h": 0,
-      "volume24h": 0,
-      "volume1h": 0,
-      "liquidityUsd": 0,
-      "fdv": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 0
-      },
-      "safety": {
-        "safetyScore": 35,
-        "status": "CAUTION",
-        "flags": [
-          "NEW_LAUNCH",
-          "NO_MARKET_DATA_YET"
-        ]
-      },
-      "dexUrl": "https://bankr.bot/terminal/trade?out=0xf8536c898ecf4c37d00521daab47a5b692cbeba3&chain=base",
-      "poolId": "0x2fc6106d61fafdbb44471ec0404f473658dd6f9a878c847d06dd3fcc8b61f959",
-      "deployer": "0x86220fa0e9eebf210a9484487e77e470e678362d",
-      "feeRecipient": "0xa1c1ed3d93c92daf2de137d4ff0ac511f68b8fd6",
-      "launchTimestamp": 1798297271957,
-      "isNew": true,
-      "hasMarketData": false
     }
   ],
   "whaleRadar": [
     {
-      "id": "ACT-Reflecto-VOL",
-      "timestamp": "2026-12-26T18:17:42.059Z",
-      "token": "Reflecto",
+      "id": "ACT-UTOPIA-VOL",
+      "timestamp": "2026-12-26T22:07:21.868Z",
+      "token": "UTOPIA",
       "chain": "BASE",
-      "type": "BUY",
-      "amountUsd": "165674.49",
+      "type": "SELL",
+      "amountUsd": "18716.95",
       "priceImpact": null,
       "txHash": null,
       "label": "HIGH VOLUME",
-      "detail": "Vol $165674 · Liq $18082",
-      "address": "0xa69b6a615867c81d21f5dbbd3358d27425411ba3"
+      "detail": "Vol $18717 · Liq $8723",
+      "address": "0xf8093e8453c38faa5219463cc51f7fc69ce6fba3"
     },
     {
-      "id": "ACT-Reflecto-AVG",
-      "timestamp": "2026-12-26T18:17:42.058Z",
-      "token": "Reflecto",
+      "id": "ACT-DOCK-BUY",
+      "timestamp": "2026-12-26T22:07:21.868Z",
+      "token": "DOCK",
       "chain": "BASE",
-      "type": "MIXED",
-      "amountUsd": "118.00",
+      "type": "BUY",
+      "amountUsd": "2296.39",
+      "priceImpact": null,
+      "txHash": null,
+      "label": "BUY PRESSURE",
+      "detail": "25 buys / 11 sells · 69% buy",
+      "address": "0x22ad4b0a9dc1bc9bf2bf4b0c8dbe0a94ab430ba3"
+    },
+    {
+      "id": "ACT-UTOPIA-AVG",
+      "timestamp": "2026-12-26T22:07:21.868Z",
+      "token": "UTOPIA",
+      "chain": "BASE",
+      "type": "BUY",
+      "amountUsd": "110.75",
       "priceImpact": null,
       "txHash": null,
       "label": "AVG TRADE",
-      "detail": "Avg $118 / tx · 1404 txns",
-      "address": "0xa69b6a615867c81d21f5dbbd3358d27425411ba3"
+      "detail": "Avg $111 / tx · 169 txns",
+      "address": "0xf8093e8453c38faa5219463cc51f7fc69ce6fba3"
+    },
+    {
+      "id": "ACT-AGTC-AVG",
+      "timestamp": "2026-12-26T22:07:21.868Z",
+      "token": "AGTC",
+      "chain": "BASE",
+      "type": "BUY",
+      "amountUsd": "92.94",
+      "priceImpact": null,
+      "txHash": null,
+      "label": "AVG TRADE",
+      "detail": "Avg $93 / tx · 229 txns",
+      "address": "0x465e32270571a899532af593eed874e436e91ba3"
     }
   ]
 }
